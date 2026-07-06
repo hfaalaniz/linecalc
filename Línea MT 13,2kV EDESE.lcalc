@@ -1,0 +1,543 @@
+{
+  "Datos": {
+    "Nombre": "L\u00EDnea MT 13,2kV EDESE",
+    "Cliente": "",
+    "Obra": "Electrificaci\u00F3n rural",
+    "Localidad": "Santiago del Estero",
+    "Proyectista": "",
+    "Matricula": "",
+    "Fecha": "2026-07-05T00:00:00-03:00",
+    "Observaciones": ""
+  },
+  "TensionLineaV": 13200,
+  "PotenciaCcRedMva": 100,
+  "CostoKwh": 0.12,
+  "ConductorSeleccionado": "AAAC 35mm\u00B2 (6201)",
+  "Transformadores": [
+    {
+      "Id": "T1",
+      "DistanciaKm": 0.751,
+      "CosPhi": 0.9,
+      "Zet": "",
+      "TipoSubestacion": "Aerea",
+      "Usuarios": [
+        {
+          "Nombre": "Dom1",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom2",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom3",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom4",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom5",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        }
+      ]
+    },
+    {
+      "Id": "T2",
+      "DistanciaKm": 0.7,
+      "CosPhi": 0.9,
+      "Zet": "",
+      "TipoSubestacion": "Aerea",
+      "Usuarios": [
+        {
+          "Nombre": "Dom1",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom2",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom3",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom4",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom5",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom6",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom7",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom8",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom9",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Dom10",
+          "Tipo": "Domiciliario",
+          "PotenciaConectadaKw": 3,
+          "FactorDemanda": 0.5
+        },
+        {
+          "Nombre": "Ind1",
+          "Tipo": "IndustrialPequeno",
+          "PotenciaConectadaKw": 15,
+          "FactorDemanda": 0.8
+        },
+        {
+          "Nombre": "Ind2",
+          "Tipo": "IndustrialPequeno",
+          "PotenciaConectadaKw": 15,
+          "FactorDemanda": 0.8
+        }
+      ]
+    }
+  ],
+  "CatalogoConductores": [
+    {
+      "Nombre": "AAAC 35mm\u00B2 (6201)",
+      "Material": "AAAC",
+      "SeccionMm2": 34.4,
+      "DiametroMm": 7.5,
+      "PesoKgPorKm": 94,
+      "CargaRoturaKg": 1100,
+      "ResistenciaOhmKm": 0.9689,
+      "ReactanciaOhmKm": 0.373,
+      "ModuloElasticidadKgMm2": 6000,
+      "CoefDilatacion": 2.3E-05,
+      "CoefTemperaturaResistencia": 0.0036,
+      "TemperaturaMaximaServicioC": 80,
+      "CorrienteAdmisibleA": 140
+    },
+    {
+      "Nombre": "AAAC 50mm\u00B2 (6201)",
+      "Material": "AAAC",
+      "SeccionMm2": 49.5,
+      "DiametroMm": 9,
+      "PesoKgPorKm": 135,
+      "CargaRoturaKg": 1570,
+      "ResistenciaOhmKm": 0.6735,
+      "ReactanciaOhmKm": 0.363,
+      "ModuloElasticidadKgMm2": 6000,
+      "CoefDilatacion": 2.3E-05,
+      "CoefTemperaturaResistencia": 0.0036,
+      "TemperaturaMaximaServicioC": 80,
+      "CorrienteAdmisibleA": 175
+    },
+    {
+      "Nombre": "AAAC 70mm\u00B2 (6201)",
+      "Material": "AAAC",
+      "SeccionMm2": 70.1,
+      "DiametroMm": 10.7,
+      "PesoKgPorKm": 191,
+      "CargaRoturaKg": 2166,
+      "ResistenciaOhmKm": 0.4755,
+      "ReactanciaOhmKm": 0.353,
+      "ModuloElasticidadKgMm2": 6000,
+      "CoefDilatacion": 2.3E-05,
+      "CoefTemperaturaResistencia": 0.0036,
+      "TemperaturaMaximaServicioC": 80,
+      "CorrienteAdmisibleA": 220
+    },
+    {
+      "Nombre": "AAAC 120mm\u00B2 (6201)",
+      "Material": "AAAC",
+      "SeccionMm2": 119.4,
+      "DiametroMm": 14,
+      "PesoKgPorKm": 325,
+      "CargaRoturaKg": 3690,
+      "ResistenciaOhmKm": 0.2791,
+      "ReactanciaOhmKm": 0.337,
+      "ModuloElasticidadKgMm2": 6000,
+      "CoefDilatacion": 2.3E-05,
+      "CoefTemperaturaResistencia": 0.0036,
+      "TemperaturaMaximaServicioC": 80,
+      "CorrienteAdmisibleA": 315
+    },
+    {
+      "Nombre": "ACSR 1/0 AWG (Raven)",
+      "Material": "ACSR",
+      "SeccionMm2": 53.5,
+      "DiametroMm": 10.11,
+      "PesoKgPorKm": 216,
+      "CargaRoturaKg": 1955,
+      "ResistenciaOhmKm": 0.5391,
+      "ReactanciaOhmKm": 0.36,
+      "ModuloElasticidadKgMm2": 8100,
+      "CoefDilatacion": 1.91E-05,
+      "CoefTemperaturaResistencia": 0.00403,
+      "TemperaturaMaximaServicioC": 75,
+      "CorrienteAdmisibleA": 200
+    },
+    {
+      "Nombre": "ACSR 2/0 AWG (Quail)",
+      "Material": "ACSR",
+      "SeccionMm2": 67.4,
+      "DiametroMm": 11.35,
+      "PesoKgPorKm": 273,
+      "CargaRoturaKg": 2452,
+      "ResistenciaOhmKm": 0.4275,
+      "ReactanciaOhmKm": 0.352,
+      "ModuloElasticidadKgMm2": 8100,
+      "CoefDilatacion": 1.91E-05,
+      "CoefTemperaturaResistencia": 0.00403,
+      "TemperaturaMaximaServicioC": 75,
+      "CorrienteAdmisibleA": 230
+    },
+    {
+      "Nombre": "ACSR 4/0 AWG (Penguin)",
+      "Material": "ACSR",
+      "SeccionMm2": 107.2,
+      "DiametroMm": 14.31,
+      "PesoKgPorKm": 433,
+      "CargaRoturaKg": 3821,
+      "ResistenciaOhmKm": 0.2689,
+      "ReactanciaOhmKm": 0.337,
+      "ModuloElasticidadKgMm2": 8100,
+      "CoefDilatacion": 1.91E-05,
+      "CoefTemperaturaResistencia": 0.00403,
+      "TemperaturaMaximaServicioC": 75,
+      "CorrienteAdmisibleA": 310
+    },
+    {
+      "Nombre": "Cobre 25mm\u00B2",
+      "Material": "Cobre",
+      "SeccionMm2": 25,
+      "DiametroMm": 6.3,
+      "PesoKgPorKm": 224,
+      "CargaRoturaKg": 970,
+      "ResistenciaOhmKm": 0.7268,
+      "ReactanciaOhmKm": 0.351,
+      "ModuloElasticidadKgMm2": 12000,
+      "CoefDilatacion": 1.7E-05,
+      "CoefTemperaturaResistencia": 0.00393,
+      "TemperaturaMaximaServicioC": 70,
+      "CorrienteAdmisibleA": 140
+    }
+  ],
+  "CatalogoMateriales": [
+    {
+      "Codigo": "COND-AL",
+      "Descripcion": "Conductor de aluminio/aleaci\u00F3n (seg\u00FAn c\u00E1lculo)",
+      "Rubro": "Conductores",
+      "Unidad": "km",
+      "PrecioUnitario": 2500,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 2500
+    },
+    {
+      "Codigo": "POSTE-HA",
+      "Descripcion": "Poste de hormig\u00F3n armado 12m/700kg",
+      "Rubro": "Postes",
+      "Unidad": "u",
+      "PrecioUnitario": 350,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 350
+    },
+    {
+      "Codigo": "CRUCETA",
+      "Descripcion": "Cruceta de acero galvanizado L=1,50m",
+      "Rubro": "Crucetas",
+      "Unidad": "u",
+      "PrecioUnitario": 45,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 45
+    },
+    {
+      "Codigo": "AISL-PIN",
+      "Descripcion": "Aislador de porcelana tipo pin MT",
+      "Rubro": "Aisladores",
+      "Unidad": "u",
+      "PrecioUnitario": 12,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 12
+    },
+    {
+      "Codigo": "AISL-SUSP",
+      "Descripcion": "Aislador de suspensi\u00F3n (cadena)",
+      "Rubro": "Aisladores",
+      "Unidad": "u",
+      "PrecioUnitario": 18,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 18
+    },
+    {
+      "Codigo": "MORSA",
+      "Descripcion": "Morseter\u00EDa y v\u00EDnculos (juego por poste)",
+      "Rubro": "Morseteria",
+      "Unidad": "u",
+      "PrecioUnitario": 25,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 25
+    },
+    {
+      "Codigo": "FUS-XS",
+      "Descripcion": "Seccionador fusible tipo XS (cut-out) \u002B fusible",
+      "Rubro": "Protecciones",
+      "Unidad": "u",
+      "PrecioUnitario": 90,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 90
+    },
+    {
+      "Codigo": "DESC-ZNO",
+      "Descripcion": "Descargador de sobretensi\u00F3n ZnO MT",
+      "Rubro": "Protecciones",
+      "Unidad": "u",
+      "PrecioUnitario": 60,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 60
+    },
+    {
+      "Codigo": "TRAFO",
+      "Descripcion": "Transformador de distribuci\u00F3n MT/BT",
+      "Rubro": "Transformadores",
+      "Unidad": "u",
+      "PrecioUnitario": 3500,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 3500
+    },
+    {
+      "Codigo": "SE-PLAT",
+      "Descripcion": "Plataforma/soporte de trafo sobre poste (S.E. a\u00E9rea)",
+      "Rubro": "Accesorios",
+      "Unidad": "u",
+      "PrecioUnitario": 280,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 280
+    },
+    {
+      "Codigo": "SE-BASE",
+      "Descripcion": "Base civil \u002B plataforma a nivel (S.E. a nivel)",
+      "Rubro": "Accesorios",
+      "Unidad": "u",
+      "PrecioUnitario": 900,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 900
+    },
+    {
+      "Codigo": "SE-CABINA",
+      "Descripcion": "Cabina/sala \u002B celdas MT (S.E. interior)",
+      "Rubro": "Accesorios",
+      "Unidad": "u",
+      "PrecioUnitario": 4200,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 4200
+    },
+    {
+      "Codigo": "SE-MALLA",
+      "Descripcion": "Malla de puesta a tierra de subestaci\u00F3n",
+      "Rubro": "PuestaTierra",
+      "Unidad": "u",
+      "PrecioUnitario": 350,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 350
+    },
+    {
+      "Codigo": "JABAL",
+      "Descripcion": "Jabalina de PAT 1,5m \u002B conexi\u00F3n",
+      "Rubro": "PuestaTierra",
+      "Unidad": "u",
+      "PrecioUnitario": 22,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 22
+    },
+    {
+      "Codigo": "CABLE-PAT",
+      "Descripcion": "Cable de puesta a tierra Cu 25mm\u00B2",
+      "Rubro": "PuestaTierra",
+      "Unidad": "m",
+      "PrecioUnitario": 6,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 6
+    },
+    {
+      "Codigo": "MO-TEND",
+      "Descripcion": "Mano de obra tendido y montaje",
+      "Rubro": "ManoDeObra",
+      "Unidad": "km",
+      "PrecioUnitario": 1800,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 1800
+    },
+    {
+      "Codigo": "MO-TRAFO",
+      "Descripcion": "Mano de obra montaje de subestaci\u00F3n a\u00E9rea",
+      "Rubro": "ManoDeObra",
+      "Unidad": "u",
+      "PrecioUnitario": 500,
+      "Apu": [],
+      "TieneApu": false,
+      "PrecioEfectivo": 500
+    }
+  ],
+  "Presupuesto": {
+    "Moneda": "$",
+    "FechaLista": "2026-07-05T00:00:00-03:00",
+    "GastosGeneralesPorc": 15,
+    "BeneficioPorc": 10,
+    "IvaPorc": 21,
+    "Items": [],
+    "CostoDirecto": 0,
+    "CostoMateriales": 0,
+    "CostoManoObra": 0,
+    "GastosGenerales": 0,
+    "Beneficio": 0,
+    "SubtotalNeto": 0,
+    "Iva": 0,
+    "Total": 0
+  },
+  "Red": {
+    "EscalaMetrosPorUnidad": 1,
+    "Nodos": [
+      {
+        "Id": "N2",
+        "X": 1120,
+        "Y": 560,
+        "Tipo": "Alimentacion",
+        "TransformadorId": "T1",
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N3",
+        "X": 1190,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N4",
+        "X": 1260,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N8",
+        "X": 1330,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N9",
+        "X": 1400,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N10",
+        "X": 1470,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N12",
+        "X": 1540,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N13",
+        "X": 1610,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N14",
+        "X": 1680,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N15",
+        "X": 1750,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      },
+      {
+        "Id": "N20",
+        "X": 1820,
+        "Y": 560,
+        "Tipo": "Suspension",
+        "TransformadorId": null,
+        "AlturaPosteM": 12
+      }
+    ],
+    "Tramos": []
+  },
+  "TieneRed": false
+}

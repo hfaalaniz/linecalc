@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- SkiaSharp.Views.WindowsForms arrastra OpenTK (net4x) solo para SKGLControl, que no usamos
+         (dibujamos con SKControl raster). Suprimimos el aviso de compatibilidad de framework. -->
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LineCalc.Core\LineCalc.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp.Views.WindowsForms" Version="4.148.0" />
+  </ItemGroup>
+</Project>
